@@ -1,0 +1,17 @@
+# Local tooling and checks
+.taste-skill/
+shots/
+
+# Scratch files from previewing states
+test-*.html
+test-mock.js
+_mock.html
+
+# Local agent config (contains credentials)
+.opencode/
+
+# Design reference, not site content
+Screenshot *.png
+
+# OS noise
+.DS_Store
