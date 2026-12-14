@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" data-type="service" data-radius="soft">
+<html lang="th" data-type="service" data-radius="soft">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BoyAlone99 — Twitch streams, ranked grinds &amp; chaos clips</title>
-<meta name="description" content="BoyAlone99 streams ranked grinds, community lobbies and chaos clips on Twitch. Watch live, catch past streams, and see the latest videos on YouTube.">
+<title>BoyAlone99 — สตรีม Twitch ปั้นแรงค์และคลิปวุ่นวาย</title>
+<meta name="description" content="BoyAlone99 สตรีมปั้นแรงค์ ล็อบบี้คอมมูนิตี้ และคลิปวุ่นวายบน Twitch ดูไลฟ์ ดูสตรีมย้อนหลัง และชมวิดีโอล่าสุดบน YouTube">
 <meta name="page-type" content="service">
 <meta name="site-kind" content="other">
 <meta name="theme-color" content="#17130F">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
-<meta property="og:title" content="BoyAlone99 on Twitch">
-<meta property="og:description" content="Ranked grinds, community lobbies and chaos clips. Live on Twitch, clips on YouTube.">
+<meta property="og:title" content="BoyAlone99 บน Twitch">
+<meta property="og:description" content="ปั้นแรงค์ ล็อบบี้คอมมูนิตี้ และคลิปวุ่นวาย ไลฟ์บน Twitch คลิปบน YouTube">
 <meta property="og:image" content="assets/img/stream-poster.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317130F'/%3E%3Cpath d='M16 12c-3 0-5 2-5 5v22c0 3 2 5 5 5h4v8l9-8h19c3 0 5-2 5-5V17c0-3-2-5-5-5H16Z' fill='%23F7F2E6' stroke='%2317130F' stroke-width='2'/%3E%3Ccircle cx='26' cy='27' r='2.4' fill='%2317130F'/%3E%3Ccircle cx='40' cy='27' r='2.4' fill='%2317130F'/%3E%3Cpath d='M24 35c4 5 13 5 17 0' fill='none' stroke='%2317130F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317130F'/%3E%3Crect x='12' y='12' width='40' height='30' rx='8' fill='%23FFD24A' stroke='%230C0A08' stroke-width='3'/%3E%3Cpath d='M22 42v10l10-10Z' fill='%23FFD24A' stroke='%230C0A08' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Mali:wght@600;700&display=swap" rel="stylesheet">
@@ -23,7 +23,7 @@
    BoyAlone99 — hand-cut paper stickers on a dark stage.
    The visual system comes straight from the stream overlay:
    warm-white panels with thick inked edges, a black lower bar,
-   marker-yellow accents and one doodle mascot.
+   marker-yellow accents and torn-paper edges.
    ============================================================ */
 :root{
   --ground:#17130F;
@@ -83,9 +83,6 @@ main{display:block;}
 #main:focus-visible,section[id]:focus-visible{outline-color:var(--marker);outline-offset:-4px;}
 .ico{width:24px;height:24px;fill:currentColor;flex:none;}
 .ico--stroke{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-.m-face{fill:var(--paper);stroke:var(--ink);stroke-width:2.8;stroke-linejoin:round;}
-.m-eye{fill:var(--ink);}
-.m-line{fill:none;stroke:var(--ink);stroke-width:2.8;stroke-linecap:round;}
 
 /* ---------- skip link ---------- */
 .skip{
@@ -118,18 +115,8 @@ main{display:block;}
 }
 .site-head.is-scrolled{box-shadow:0 12px 30px rgba(0,0,0,.45);}
 .head-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px;}
-.brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-family:var(--font-display);font-weight:700;font-size:23px;line-height:1;letter-spacing:.01em;flex:none;}
-.brand-mark{
-  width:44px;height:44px;flex:none;
-  background:var(--marker);border:3px solid var(--ink);
-  border-radius:15px 17px 13px 18px / 17px 13px 18px 15px;
-  display:grid;place-items:center;
-  box-shadow:3px 3px 0 rgba(0,0,0,.65);
-}
-.brand-mark svg{width:34px;height:34px;overflow:visible;}
-.brand:hover .brand-mark{transform:rotate(-4deg);}
-.brand-mark{transition:transform .18s ease;}
-.brand-text small{display:inline;font-family:var(--font-body);font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);margin-left:9px;position:relative;top:-6px;}
+.brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-family:var(--font-display);font-weight:700;font-size:23px;line-height:1.1;letter-spacing:0;flex:none;}
+.brand-text small{display:inline;font-family:var(--font-body);font-size:10px;font-weight:600;letter-spacing:.03em;color:var(--muted-2);margin-left:9px;position:relative;top:-2px;}
 .nav{display:flex;align-items:center;gap:4px;}
 .nav a{
   position:relative;display:inline-flex;align-items:center;
@@ -177,10 +164,10 @@ main{display:block;}
   display:flex;align-items:center;justify-content:space-between;gap:16px;
   padding:18px 4px;min-height:64px;
   border-bottom:2px dashed var(--line-ink);
-  font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.1;
+  font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.2;
 }
 .menu-link span{display:block;}
-.menu-link small{display:block;font-family:var(--font-body);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--on-paper-muted);margin-top:5px;}
+.menu-link small{display:block;font-family:var(--font-body);font-size:12px;font-weight:500;letter-spacing:.02em;color:var(--on-paper-muted);margin-top:5px;}
 .menu-link .ico{width:20px;height:20px;opacity:.55;transition:transform .18s ease;}
 .menu-link:hover .ico{transform:translate(2px,-2px);}
 .menu-social{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px;}
@@ -220,7 +207,7 @@ main{display:block;}
 .status{
   display:inline-flex;align-items:center;gap:9px;
   color:var(--muted);
-  font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  font-size:12.5px;font-weight:600;letter-spacing:.05em;
   margin-bottom:20px;
 }
 .status[data-state="live"]{color:var(--paper);}
@@ -230,7 +217,7 @@ main{display:block;}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(217,58,43,.55);}70%{box-shadow:0 0 0 8px rgba(217,58,43,0);}100%{box-shadow:0 0 0 0 rgba(217,58,43,0);}}
 .hero h1{
   font-family:var(--font-display);font-weight:700;
-  font-size:clamp(34px,4.4vw,56px);line-height:1.08;letter-spacing:-.015em;
+  font-size:clamp(34px,4.4vw,56px);line-height:1.18;letter-spacing:0;
   margin-bottom:20px;
 }
 .mark{
@@ -292,14 +279,14 @@ main{display:block;}
   background:var(--paper);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);
   transform:rotate(45deg);border-bottom-right-radius:4px;
 }
-.bubble-label{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--on-paper-muted);margin-bottom:4px;}
+.bubble-label{display:block;font-size:10.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--on-paper-muted);margin-bottom:4px;}
 .stage-bubble p{font-size:14.5px;line-height:1.4;font-weight:500;}
 .live-pill{
   position:absolute;top:12px;left:12px;z-index:2;pointer-events:none;
   display:inline-flex;align-items:center;gap:7px;
   background:var(--paper);color:var(--ink);
   border:2.5px solid var(--ink);border-radius:10px 13px 9px 14px / 13px 9px 14px 10px;
-  padding:5px 10px;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 10px;font-size:11.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;
   box-shadow:3px 3px 0 rgba(0,0,0,.55);
 }
 .live-pill b{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);}
@@ -350,8 +337,8 @@ main{display:block;}
 }
 .channel-icon .ico{width:21px;height:21px;}
 .channel-text{min-width:0;flex:1;}
-.channel-label{display:block;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--on-paper-muted);}
-.channel-name{display:block;font-family:var(--font-display);font-weight:700;font-size:19px;line-height:1.15;margin-top:2px;}
+.channel-label{display:block;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--on-paper-muted);}
+.channel-name{display:block;font-family:var(--font-display);font-weight:700;font-size:19px;line-height:1.3;margin-top:2px;}
 .channel-arrow{width:16px;height:16px;flex:none;opacity:.5;transition:opacity .16s ease,transform .16s ease;}
 .channel:hover .channel-arrow{opacity:1;transform:translate(2px,-2px);}
 
@@ -360,7 +347,7 @@ main{display:block;}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px 32px;flex-wrap:wrap;margin-bottom:clamp(24px,3vw,36px);}
 .sec-head h2,.band-paper h2{
   font-family:var(--font-display);font-weight:700;
-  font-size:clamp(30px,3.2vw,40px);line-height:1.08;letter-spacing:-.01em;
+  font-size:clamp(30px,3.2vw,40px);line-height:1.2;letter-spacing:0;
   padding-bottom:14px;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 10'%3E%3Cpath d='M2 6.6C34 2.6 62 7.1 94 5.3c26-1.5 50 2.1 84-2' fill='none' stroke='%23FFD24A' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:left bottom;background-size:178px 9px;
@@ -434,22 +421,14 @@ main{display:block;}
   padding:clamp(22px,4vw,38px);
   box-shadow:6px 7px 0 rgba(0,0,0,.55);
 }
-.empty-art{flex:none;width:96px;height:96px;display:grid;place-items:center;background:var(--paper-2);border:2.5px solid var(--ink);border-radius:26px 30px 24px 32px / 30px 24px 32px 26px;}
-.empty-art svg{width:74px;height:74px;}
 .empty-copy{flex:1;min-width:min(100%,260px);}
-.empty-copy h3{font-family:var(--font-display);font-weight:700;font-size:19px;line-height:1.2;margin-bottom:6px;}
+.empty-copy h3{font-family:var(--font-display);font-weight:700;font-size:19px;line-height:1.3;margin-bottom:6px;}
 .empty-copy p{font-size:16px;line-height:1.55;color:var(--on-paper-muted);max-width:52ch;margin-bottom:16px;}
 .empty--compact{padding:22px 24px;gap:18px;}
-.empty--compact .empty-art{width:64px;height:64px;border-radius:20px 24px 18px 26px / 24px 18px 26px 20px;}
-.empty--compact .empty-art svg{width:48px;height:48px;}
 .empty--compact .empty-copy h3{font-size:19px;}
 .empty--compact .empty-copy p{font-size:15px;margin-bottom:12px;}
 .empty--compact .btn{min-height:44px;padding:8px 14px;font-size:13.5px;}
 
-@media (min-width:721px){
-  .empty{justify-content:center;}
-  .empty-copy{flex:0 1 600px;}
-}
 .grid-foot{display:flex;justify-content:center;margin-top:clamp(24px,3.5vw,38px);}
 .grid-foot:has([hidden]){display:none;}
 
@@ -475,7 +454,7 @@ main{display:block;}
   background:var(--marker);
 }
 .beat:nth-child(2) .beat-num{background:var(--paper-2);}
-.beat h3{font-size:19px;font-weight:600;line-height:1.25;margin-bottom:3px;}
+.beat h3{font-size:19px;font-weight:600;line-height:1.35;margin-bottom:3px;}
 .beat p{font-size:15px;line-height:1.5;color:var(--on-paper-muted);max-width:44ch;}
 .about-art{position:relative;}
 .about-bubble{
@@ -492,11 +471,10 @@ main{display:block;}
   background:var(--paper);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);
   transform:rotate(45deg);border-bottom-right-radius:6px;
 }
-.about-bubble svg{width:96px;height:96px;margin:0 auto 12px;}
 .about-bubble .btn{margin-top:18px;}
 .about-bubble .bubble-line{
   font-family:var(--font-display);font-weight:700;
-  font-size:clamp(26px,3.2vw,38px);line-height:1.08;letter-spacing:-.01em;
+  font-size:clamp(26px,3.2vw,38px);line-height:1.2;letter-spacing:0;
   margin-bottom:10px;
 }
 .about-bubble p{font-size:15.5px;line-height:1.55;color:var(--on-paper-muted);max-width:27ch;margin-inline:auto;}
@@ -509,7 +487,6 @@ main{display:block;}
 .foot-top{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap;}
 .foot-brand{max-width:34ch;}
 .foot-brand .brand{color:var(--paper);font-size:24px;}
-.foot-brand .brand-mark{background:var(--marker);border-color:var(--ink);box-shadow:3px 3px 0 rgba(0,0,0,.6);}
 .foot-brand p{font-size:14px;line-height:1.6;color:var(--muted);margin-top:12px;}
 .foot-nav{display:flex;flex-wrap:wrap;gap:2px 22px;}
 .foot-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:14.5px;color:var(--muted);border-bottom:2px solid transparent;transition:color .15s,border-color .15s;}
@@ -546,9 +523,9 @@ main{display:block;}
 }
 .dock.is-visible{transform:none;}
 .dock-text{min-width:0;}
-.dock-state{display:flex;align-items:center;gap:7px;font-size:9.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--on-paper-muted);}
+.dock-state{display:flex;align-items:center;gap:7px;font-size:9.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--on-paper-muted);}
 .dock-state .status-dot{width:8px;height:8px;}
-.dock-title{font-family:var(--font-display);font-weight:700;font-size:16px;line-height:1.2;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.dock-title{font-family:var(--font-display);font-weight:700;font-size:16px;line-height:1.3;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .dock .btn{flex:none;}
 
 /* ---------- motion ---------- */
@@ -593,8 +570,6 @@ a,button{scroll-margin-top:96px;}
   .menu{inset:68px 0 0;}
   .head-in{min-height:68px;}
   .brand{font-size:21px;}
-  .brand-mark{width:40px;height:40px;}
-  .brand-mark svg{width:30px;height:30px;}
 }
 @media (max-width:720px){
   .wrap{width:calc(100% - 40px);}
@@ -620,8 +595,6 @@ a,button{scroll-margin-top:96px;}
   .about-bubble{box-shadow:6px 7px 0 var(--ink);}
   .dock{left:8px;right:8px;bottom:8px;}
   .dock .btn{padding-inline:14px;}
-  .empty-art{width:72px;height:72px;}
-  .empty-art svg{width:56px;height:56px;}
   .empty .btn{width:100%;}
   .grid-foot .btn{width:100%;}
   .about-bubble .btn{width:100%;}
@@ -640,12 +613,6 @@ a,button{scroll-margin-top:96px;}
       <feTurbulence type="fractalNoise" baseFrequency="0.013 0.031" numOctaves="2" seed="9" result="noise"/>
       <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
-    <symbol id="mascot" viewBox="0 0 64 64">
-      <path class="m-face" d="M15.5 8.5c-3.6 0-6.5 2.9-6.5 6.4v20.7c0 3.5 2.9 6.4 6.5 6.4h3.4v9.3l10.6-9.3h19.1c3.6 0 6.5-2.9 6.5-6.4V14.9c0-3.5-2.9-6.4-6.5-6.4h-33.1Z"/>
-      <circle class="m-eye" cx="24.6" cy="25.4" r="2.7"/>
-      <circle class="m-eye" cx="39.4" cy="25.4" r="2.7"/>
-      <path class="m-line" d="M22.7 34.4c3.7 4.6 14.2 4.6 17.9 0"/>
-    </symbol>
     <symbol id="i-twitch" viewBox="0 0 24 24"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></symbol>
     <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
     <symbol id="i-kick" viewBox="0 0 24 24"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></symbol>
@@ -658,24 +625,23 @@ a,button{scroll-margin-top:96px;}
   </defs>
 </svg>
 
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
 
 <header class="site-head" id="top">
   <div class="wrap head-in">
-    <a class="brand" href="#top" aria-label="BoyAlone99 — back to top">
-      <span class="brand-mark"><svg aria-hidden="true"><use href="#mascot"/></svg></span>
-      <span class="brand-text">BoyAlone99<small>Twitch streamer</small></span>
+    <a class="brand" href="#top" aria-label="BoyAlone99 — กลับขึ้นด้านบน">
+      <span class="brand-text">BoyAlone99<small>สตรีมเมอร์ Twitch</small></span>
     </a>
-    <nav class="nav" aria-label="Main">
-      <a href="#live">Live</a>
-      <a href="#videos">Videos</a>
-      <a href="#archive">Archive</a>
-      <a href="#about">About</a>
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a href="#live">ไลฟ์</a>
+      <a href="#videos">วิดีโอ</a>
+      <a href="#archive">ย้อนหลัง</a>
+      <a href="#about">เกี่ยวกับ</a>
       <a href="https://neon-granita-d423fd.netlify.app" target="_blank" rel="noopener">Alone Coins <svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </nav>
     <div class="head-actions">
-      <a class="btn btn-primary btn-sm" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>Follow on Twitch</a>
-      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <a class="btn btn-primary btn-sm" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>ติดตามบน Twitch</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="เปิดเมนู">
         <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
     </div>
@@ -684,44 +650,44 @@ a,button{scroll-margin-top:96px;}
 
 <div class="menu" id="menu" hidden>
   <div class="wrap">
-    <nav aria-label="Menu">
+    <nav aria-label="เมนู">
       <div class="menu-list">
-        <a class="menu-link" href="#live"><span>Live<small>The stream, when it is up</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="menu-link" href="#videos"><span>Videos<small>Latest uploads on YouTube</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="menu-link" href="#archive"><span>Archive<small>Past streams, full runs</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="menu-link" href="#about"><span>About<small>The channel in one minute</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="menu-link" href="https://neon-granita-d423fd.netlify.app" target="_blank" rel="noopener"><span>Alone Coins<small>The side project</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="menu-link" href="#live"><span>ไลฟ์<small>สตรีม เมื่อมีการไลฟ์</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="menu-link" href="#videos"><span>วิดีโอ<small>อัปโหลดล่าสุดบน YouTube</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="menu-link" href="#archive"><span>ย้อนหลัง<small>สตรีมที่ผ่านมา คลิปเต็ม</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="menu-link" href="#about"><span>เกี่ยวกับ<small>รู้จักช่องในหนึ่งนาที</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="menu-link" href="https://neon-granita-d423fd.netlify.app" target="_blank" rel="noopener"><span>Alone Coins<small>โปรเจกต์ข้างเคียง</small></span><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </nav>
     <div class="menu-social">
-      <a class="social" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 on Twitch"><svg class="ico" aria-hidden="true"><use href="#i-twitch"/></svg></a>
-      <a class="social" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener" aria-label="BoyAlone99 on YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></a>
-      <a class="social" href="https://kick.com/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 on Kick"><svg class="ico" aria-hidden="true"><use href="#i-kick"/></svg></a>
-      <a class="social" href="https://x.com/boyalone99" target="_blank" rel="noopener" aria-label="BoyAlone99 on X"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></a>
+      <a class="social" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 บน Twitch"><svg class="ico" aria-hidden="true"><use href="#i-twitch"/></svg></a>
+      <a class="social" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener" aria-label="BoyAlone99 บน YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <a class="social" href="https://kick.com/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 บน Kick"><svg class="ico" aria-hidden="true"><use href="#i-kick"/></svg></a>
+      <a class="social" href="https://x.com/boyalone99" target="_blank" rel="noopener" aria-label="BoyAlone99 บน X"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></a>
     </div>
-    <a class="btn btn-primary" style="width:100%;margin-top:24px" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>Follow on Twitch</a>
-    <p class="menu-note">Live status updates itself. No account needed to watch.</p>
+    <a class="btn btn-primary" style="width:100%;margin-top:24px" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>ติดตามบน Twitch</a>
+    <p class="menu-note">สถานะไลฟ์อัปเดตเอง ไม่ต้องมีบัญชีก็ดูได้</p>
   </div>
 </div>
 
 <main id="main" tabindex="-1">
   <noscript>
-    <p class="noscript">Live status and the video lists need JavaScript. The channels still work without it: <a href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener">Twitch</a> and <a href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="noscript">สถานะไลฟ์และรายการวิดีโอต้องใช้ JavaScript แต่ลิงก์ช่องยังใช้งานได้: <a href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener">Twitch</a> และ <a href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener">YouTube</a></p>
   </noscript>
   <section class="hero" id="live" aria-labelledby="hero-title">
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy">
           <p class="status enter" data-state="unknown" style="--d:.02s">
-            <span id="status-text" role="status">Checking Twitch&hellip;</span>
+            <span id="status-text" role="status">กำลังเช็ก Twitch&hellip;</span>
           </p>
-          <h1 class="enter" id="hero-title" style="--d:.08s">BoyAlone99 streams ranked grinds and <span class="mark">chaos clips</span>.</h1>
-          <p class="lede enter" style="--d:.14s">Streams live on Twitch. Full runs and clips land on YouTube &mdash; no account needed to watch.</p>
+          <h1 class="enter" id="hero-title" style="--d:.08s">BoyAlone99 สตรีมปั้นแรงค์และ<span class="mark">คลิปวุ่นวาย</span></h1>
+          <p class="lede enter" style="--d:.14s">สตรีมสดบน Twitch คลิปเต็มและไฮไลต์ลง YouTube &mdash; ดูได้โดยไม่ต้องมีบัญชี</p>
           <div class="hero-actions enter" style="--d:.2s">
-            <a class="btn btn-primary" id="hero-cta" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>Follow on Twitch</a>
-            <a class="text-link" href="#videos">See the latest videos <svg class="ico ico--stroke" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <a class="btn btn-primary" id="hero-cta" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>ติดตามบน Twitch</a>
+            <a class="text-link" href="#videos">ดูวิดีโอล่าสุด <svg class="ico ico--stroke" aria-hidden="true"><use href="#i-down"/></svg></a>
           </div>
-          <p class="hero-note enter" style="--d:.26s"><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-check"/></svg> Follow once and turn on notifications so the next stream reaches you.</p>
+          <p class="hero-note enter" style="--d:.26s"><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-check"/></svg> ติดตามครั้งเดียวแล้วเปิดการแจ้งเตือน จะได้ไม่พลาดสตรีมถัดไป</p>
         </div>
 
         <div class="stage enter" style="--d:.14s">
@@ -730,14 +696,14 @@ a,button{scroll-margin-top:96px;}
               <img class="stage-poster" src="assets/img/stream-poster.webp" srcset="assets/img/stream-poster-sm.webp 700w, assets/img/stream-poster.webp 1400w" sizes="(max-width: 1080px) 92vw, 600px" width="1400" height="788" alt="" fetchpriority="high" decoding="async">
               <span class="poster-shade" aria-hidden="true"></span>
               <div class="stage-bubble">
-                <span class="bubble-label">Offline right now</span>
-                <p>Follow on Twitch and switch on notifications for the next stream.</p>
+                <span class="bubble-label">ออฟไลน์อยู่</span>
+                <p>ติดตามบน Twitch แล้วเปิดการแจ้งเตือนสำหรับสตรีมถัดไป</p>
               </div>
             </div>
             <div class="stage-bar">
               <div class="stage-info">
                 <p class="stage-title" id="stage-title">BoyAlone99</p>
-                <p class="stage-sub" id="stage-sub">Ranked grinds, community lobbies, and chaos clips.</p>
+                <p class="stage-sub" id="stage-sub">ปั้นแรงค์ ล็อบบี้คอมมูนิตี้ และคลิปวุ่นวาย</p>
               </div>
             </div>
           </div>
@@ -746,33 +712,33 @@ a,button{scroll-margin-top:96px;}
       </div>
 
       <nav class="channels" aria-labelledby="channels-title">
-        <h2 class="sr-only" id="channels-title">Where to watch</h2>
+        <h2 class="sr-only" id="channels-title">ช่องทางรับชม</h2>
         <ul class="channel-rail">
           <li>
             <a class="channel channel--primary" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener">
               <span class="channel-icon"><svg class="ico" aria-hidden="true"><use href="#i-twitch"/></svg></span>
-              <span class="channel-text"><span class="channel-label">Live streams</span><span class="channel-name">Twitch</span></span>
+              <span class="channel-text"><span class="channel-label">สตรีมสด</span><span class="channel-name">Twitch</span></span>
               <svg class="channel-arrow ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </li>
           <li>
             <a class="channel" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener">
               <span class="channel-icon"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></span>
-              <span class="channel-text"><span class="channel-label">Latest uploads</span><span class="channel-name">YouTube</span></span>
+              <span class="channel-text"><span class="channel-label">อัปโหลดล่าสุด</span><span class="channel-name">YouTube</span></span>
               <svg class="channel-arrow ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </li>
           <li>
             <a class="channel" href="https://kick.com/BoyAlone99" target="_blank" rel="noopener">
               <span class="channel-icon"><svg class="ico" aria-hidden="true"><use href="#i-kick"/></svg></span>
-              <span class="channel-text"><span class="channel-label">Also streaming</span><span class="channel-name">Kick</span></span>
+              <span class="channel-text"><span class="channel-label">อีกช่องทาง</span><span class="channel-name">Kick</span></span>
               <svg class="channel-arrow ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </li>
           <li>
             <a class="channel" href="https://neon-granita-d423fd.netlify.app" target="_blank" rel="noopener">
               <span class="channel-icon"><svg class="ico ico--stroke" aria-hidden="true"><use href="#i-coin"/></svg></span>
-              <span class="channel-text"><span class="channel-label">Side project</span><span class="channel-name">Alone Coins</span></span>
+              <span class="channel-text"><span class="channel-label">โปรเจกต์ข้างเคียง</span><span class="channel-name">Alone Coins</span></span>
               <svg class="channel-arrow ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </li>
@@ -784,21 +750,21 @@ a,button{scroll-margin-top:96px;}
   <section class="section" id="videos" aria-labelledby="videos-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="videos-title">Latest videos</h2>
-        <a class="sec-link" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener">All videos on YouTube <svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <h2 id="videos-title">วิดีโอล่าสุด</h2>
+        <a class="sec-link" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener">วิดีโอทั้งหมดบน YouTube <svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="video-grid" id="video-grid" aria-busy="false"></div>
       <noscript>
         <div class="empty" style="margin-top:8px">
           <div class="empty-copy">
-            <h3>The latest videos are on YouTube.</h3>
-            <p>Videos need JavaScript to load into this page. The channel page always has them, newest first.</p>
-            <a class="btn btn-primary" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener">Open the YouTube channel</a>
+            <h3>วิดีโอล่าสุดอยู่บน YouTube</h3>
+            <p>หน้านี้ต้องใช้ JavaScript เพื่อโหลดวิดีโอ หน้า YouTube ของช่องมีวิดีโอเรียงใหม่สุดเสมอ</p>
+            <a class="btn btn-primary" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener">เปิดช่อง YouTube</a>
           </div>
         </div>
       </noscript>
       <div class="grid-foot">
-        <button class="btn btn-ghost" id="load-more" type="button" hidden>Load more videos</button>
+        <button class="btn btn-ghost" id="load-more" type="button" hidden>โหลดวิดีโอเพิ่ม</button>
       </div>
     </div>
   </section>
@@ -806,8 +772,8 @@ a,button{scroll-margin-top:96px;}
   <section class="section" id="archive" aria-labelledby="archive-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="archive-title">Past streams</h2>
-        <a class="sec-link" href="https://twitch.tv/BoyAlone99/videos" target="_blank" rel="noopener">Twitch archive <svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <h2 id="archive-title">สตรีมย้อนหลัง</h2>
+        <a class="sec-link" href="https://twitch.tv/BoyAlone99/videos" target="_blank" rel="noopener">คลัง Twitch <svg class="ico ico--stroke" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="video-grid" id="archive-grid" aria-busy="false"></div>
     </div>
@@ -816,30 +782,29 @@ a,button{scroll-margin-top:96px;}
   <section class="band-paper" id="about" aria-labelledby="about-title">
     <div class="wrap about-grid">
       <div class="about-copy">
-        <h2 id="about-title">About the channel</h2>
-        <p class="about-lede">BoyAlone99 streams ranked grinds and community lobbies on Twitch. Full runs and clips go up on YouTube, and the same handle is on Kick.</p>
+        <h2 id="about-title">เกี่ยวกับช่อง</h2>
+        <p class="about-lede">BoyAlone99 สตรีมปั้นแรงค์และล็อบบี้คอมมูนิตี้บน Twitch คลิปเต็มและไฮไลต์ลง YouTube และใช้ชื่อเดียวกันบน Kick</p>
         <div class="beats">
           <div class="beat">
             <span class="beat-num" aria-hidden="true">1</span>
-            <div><h3>Ranked climbs</h3><p>The grind, live and uncut on Twitch.</p></div>
+            <div><h3>ปั้นแรงค์</h3><p>การไต่แรงค์ แบบสดและไม่ตัดบน Twitch</p></div>
           </div>
           <div class="beat">
             <span class="beat-num" aria-hidden="true">2</span>
-            <div><h3>Community lobbies</h3><p>Open lobbies with chat. Chaos included.</p></div>
+            <div><h3>ล็อบบี้คอมมูนิตี้</h3><p>เปิดล็อบบี้ให้แชทเข้าร่วม พร้อมความวุ่นวาย</p></div>
           </div>
           <div class="beat">
             <span class="beat-num" aria-hidden="true">3</span>
-            <div><h3>Chaos clips</h3><p>The bits worth keeping, cut for YouTube.</p></div>
+            <div><h3>คลิปวุ่นวาย</h3><p>ช่วงที่ควรเก็บไว้ ตัดลง YouTube</p></div>
           </div>
         </div>
       </div>
       <div class="about-art">
         <div class="about-bubble">
           <span class="about-tape" aria-hidden="true"></span>
-          <svg aria-hidden="true"><use href="#mascot"/></svg>
-          <p class="bubble-line">See you in chat.</p>
-          <p>Follow on Twitch, tap the bell, and the next stream lands in your notifications.</p>
-          <a class="btn btn-primary" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>Follow on Twitch</a>
+          <p class="bubble-line">เจอกันในแชท</p>
+          <p>ติดตามบน Twitch กดกระดิ่ง แล้วสตรีมถัดไปจะเด้งเตือนคุณ</p>
+          <a class="btn btn-primary" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>ติดตามบน Twitch</a>
         </div>
       </div>
     </div>
@@ -851,47 +816,46 @@ a,button{scroll-margin-top:96px;}
   <div class="wrap foot-in">
     <div class="foot-top">
       <div class="foot-brand">
-        <a class="brand" href="#top" aria-label="BoyAlone99 — back to top">
-          <span class="brand-mark"><svg aria-hidden="true"><use href="#mascot"/></svg></span>
+        <a class="brand" href="#top" aria-label="BoyAlone99 — กลับขึ้นด้านบน">
           <span class="brand-text">BoyAlone99</span>
         </a>
-        <p>Ranked grinds, community lobbies and chaos clips. The stream is on Twitch; the highlights are on YouTube.</p>
+        <p>ปั้นแรงค์ ล็อบบี้คอมมูนิตี้ และคลิปวุ่นวาย สตรีมอยู่บน Twitch ไฮไลต์อยู่บน YouTube</p>
       </div>
-      <nav class="foot-nav" aria-label="Footer">
-        <a href="#live">Live</a>
-        <a href="#videos">Videos</a>
-        <a href="#archive">Archive</a>
-        <a href="#about">About</a>
+      <nav class="foot-nav" aria-label="เมนูท้ายเว็บ">
+        <a href="#live">ไลฟ์</a>
+        <a href="#videos">วิดีโอ</a>
+        <a href="#archive">ย้อนหลัง</a>
+        <a href="#about">เกี่ยวกับ</a>
         <a href="https://neon-granita-d423fd.netlify.app" target="_blank" rel="noopener">Alone Coins</a>
       </nav>
       <div class="social-row">
-        <a class="social" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 on Twitch"><svg class="ico" aria-hidden="true"><use href="#i-twitch"/></svg></a>
-        <a class="social" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener" aria-label="BoyAlone99 on YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></a>
-        <a class="social" href="https://kick.com/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 on Kick"><svg class="ico" aria-hidden="true"><use href="#i-kick"/></svg></a>
-        <a class="social" href="https://x.com/boyalone99" target="_blank" rel="noopener" aria-label="BoyAlone99 on X"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></a>
+        <a class="social" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 บน Twitch"><svg class="ico" aria-hidden="true"><use href="#i-twitch"/></svg></a>
+        <a class="social" href="https://youtube.com/@BoyAlone99Gaming" target="_blank" rel="noopener" aria-label="BoyAlone99 บน YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+        <a class="social" href="https://kick.com/BoyAlone99" target="_blank" rel="noopener" aria-label="BoyAlone99 บน Kick"><svg class="ico" aria-hidden="true"><use href="#i-kick"/></svg></a>
+        <a class="social" href="https://x.com/boyalone99" target="_blank" rel="noopener" aria-label="BoyAlone99 บน X"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></a>
       </div>
     </div>
     <div class="foot-bottom">
       <p>&copy; 2026 BoyAlone99</p>
-      <p>Live status from Twitch &middot; Videos from YouTube</p>
+      <p>สถานะไลฟ์จาก Twitch &middot; วิดีโอจาก YouTube</p>
     </div>
   </div>
 </footer>
 
 <div class="dock" id="dock" aria-hidden="true" inert>
   <div class="dock-text">
-    <p class="dock-state"><span class="status-dot" id="dock-dot" data-state="offline"></span><span id="dock-state">Offline</span></p>
+    <p class="dock-state"><span class="status-dot" id="dock-dot" data-state="offline"></span><span id="dock-state">ออฟไลน์</span></p>
     <p class="dock-title" id="dock-title">BoyAlone99</p>
   </div>
-  <a class="btn btn-primary btn-sm" id="dock-cta" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>Follow on Twitch</a>
+  <a class="btn btn-primary btn-sm" id="dock-cta" href="https://twitch.tv/BoyAlone99" target="_blank" rel="noopener" data-cta>ติดตามบน Twitch</a>
 </div>
 
 <template id="tpl-offline">
   <img class="stage-poster" src="assets/img/stream-poster.webp" srcset="assets/img/stream-poster-sm.webp 700w, assets/img/stream-poster.webp 1400w" sizes="(max-width: 1080px) 92vw, 600px" width="1400" height="788" alt="" decoding="async">
   <span class="poster-shade" aria-hidden="true"></span>
   <div class="stage-bubble">
-    <span class="bubble-label">Offline right now</span>
-    <p>Follow on Twitch and switch on notifications for the next stream.</p>
+    <span class="bubble-label">ออฟไลน์อยู่</span>
+    <p>ติดตามบน Twitch แล้วเปิดการแจ้งเตือนสำหรับสตรีมถัดไป</p>
   </div>
 </template>
 
@@ -899,8 +863,8 @@ a,button{scroll-margin-top:96px;}
   <img class="stage-poster" src="assets/img/stream-poster.webp" srcset="assets/img/stream-poster-sm.webp 700w, assets/img/stream-poster.webp 1400w" sizes="(max-width: 1080px) 92vw, 600px" width="1400" height="788" alt="" decoding="async">
   <span class="poster-shade" aria-hidden="true"></span>
   <div class="stage-bubble">
-    <span class="bubble-label">Status unavailable</span>
-    <p>Open Twitch to see if the stream is up. The status check could not be reached.</p>
+    <span class="bubble-label">เช็กสถานะไม่ได้</span>
+    <p>เปิด Twitch เพื่อดูว่ากำลังไลฟ์อยู่หรือไม่ ระบบเช็กสถานะเชื่อมต่อไม่ได้</p>
   </div>
 </template>
 
@@ -950,11 +914,11 @@ a,button{scroll-margin-top:96px;}
     var then = new Date(value).getTime();
     if (!then || isNaN(then)) return "";
     var minutes = Math.max(1, Math.floor((Date.now() - then) / 60000));
-    if (minutes < 60) return "started " + minutes + "m ago";
+    if (minutes < 60) return "เริ่ม " + minutes + " นาทีที่แล้ว";
     var hours = Math.floor(minutes / 60);
     var rest = minutes % 60;
-    if (hours < 24) return "started " + hours + "h" + (rest ? " " + rest + "m" : "") + " ago";
-    return "started " + Math.floor(hours / 24) + "d ago";
+    if (hours < 24) return "เริ่ม " + hours + " ชม." + (rest ? " " + rest + " น." : "") + " ที่แล้ว";
+    return "เริ่ม " + Math.floor(hours / 24) + " วันที่แล้ว";
   }
 
   function hasThai(text) {
@@ -1028,7 +992,7 @@ a,button{scroll-margin-top:96px;}
   }
 
   function livePillText(data) {
-    return data.viewers ? data.viewers.toLocaleString("en-US") + " watching" : "Live";
+    return data.viewers ? data.viewers.toLocaleString("en-US") + " คนกำลังดู" : "ไลฟ์";
   }
 
   function renderLive(data) {
@@ -1046,7 +1010,7 @@ a,button{scroll-margin-top:96px;}
 
     var frame = document.createElement("iframe");
     frame.src = embedSource();
-    frame.title = "BoyAlone99 live on Twitch";
+    frame.title = "BoyAlone99 กำลังไลฟ์บน Twitch";
     frame.allow = "autoplay; fullscreen; picture-in-picture";
     frame.setAttribute("allowfullscreen", "");
 
@@ -1063,8 +1027,8 @@ a,button{scroll-margin-top:96px;}
     data = data || {};
     var live = state === "live";
     var unknown = state === "unknown";
-    var label = live ? "Live now on Twitch" : unknown ? "Live status unavailable" : "Offline right now";
-    var cta = live ? "Watch on Twitch" : unknown ? "Open Twitch" : "Follow on Twitch";
+    var label = live ? "กำลังไลฟ์บน Twitch" : unknown ? "เช็กสถานะไลฟ์ไม่ได้" : "ออฟไลน์อยู่";
+    var cta = live ? "ดูบน Twitch" : unknown ? "เปิด Twitch" : "ติดตามบน Twitch";
 
     var statusText = $("#status-text");
     if (statusText && statusText.textContent !== label) statusText.textContent = label;
@@ -1083,7 +1047,7 @@ a,button{scroll-margin-top:96px;}
     var stageTitle = $("#stage-title");
     var stageSub = $("#stage-sub");
     if (stageTitle) {
-      stageTitle.textContent = live ? (data.title || "Live on Twitch") : "BoyAlone99";
+      stageTitle.textContent = live ? (data.title || "ไลฟ์บน Twitch") : "BoyAlone99";
       if (hasThai(data.title)) stageTitle.setAttribute("lang", "th");
       else stageTitle.removeAttribute("lang");
     }
@@ -1091,25 +1055,25 @@ a,button{scroll-margin-top:96px;}
       if (live) {
         stageSub.textContent = [
           data.game || "",
-          data.viewers ? data.viewers.toLocaleString("en-US") + " watching" : "",
+          data.viewers ? data.viewers.toLocaleString("en-US") + " คนกำลังดู" : "",
           startedAgo(data.startedAt)
         ].filter(Boolean).join(" \u00b7 ");
       } else if (unknown) {
-        stageSub.textContent = "Open Twitch to check whether the stream is up.";
+        stageSub.textContent = "เปิด Twitch เพื่อเช็กว่ากำลังไลฟ์อยู่หรือไม่";
       } else {
-        stageSub.textContent = "Ranked grinds, community lobbies, and chaos clips.";
+        stageSub.textContent = "ปั้นแรงค์ ล็อบบี้คอมมูนิตี้ และคลิปวุ่นวาย";
       }
     }
 
     var dockState = $("#dock-state");
     var dockTitle = $("#dock-title");
-    if (dockState) dockState.textContent = live ? "Live now" : unknown ? "Status unavailable" : "Offline";
+    if (dockState) dockState.textContent = live ? "กำลังไลฟ์" : unknown ? "เช็กสถานะไม่ได้" : "ออฟไลน์";
     if (dockTitle) dockTitle.textContent = live ? (data.title || "BoyAlone99") : "BoyAlone99";
 
     if (live) renderLive(data);
     else setSlot(state);
 
-    document.title = live ? "(LIVE) " + baseTitle : baseTitle;
+    document.title = live ? "(ไลฟ์) " + baseTitle : baseTitle;
     lastCheck = Date.now();
   }
 
@@ -1163,7 +1127,7 @@ a,button{scroll-margin-top:96px;}
     if (!menu || !menuBtn) return;
     menu.hidden = false;
     menuBtn.setAttribute("aria-expanded", "true");
-    menuBtn.setAttribute("aria-label", "Close menu");
+    menuBtn.setAttribute("aria-label", "ปิดเมนู");
     document.body.classList.add("menu-open");
     document.body.style.overflow = "hidden";
     pageRegions.forEach(function (node) { node.inert = true; });
@@ -1176,7 +1140,7 @@ a,button{scroll-margin-top:96px;}
     if (!menu || !menuBtn) return;
     menu.hidden = true;
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Open menu");
+    menuBtn.setAttribute("aria-label", "เปิดเมนู");
     document.body.classList.remove("menu-open");
     document.body.style.overflow = "";
     pageRegions.forEach(function (node) { node.inert = false; });
@@ -1267,7 +1231,6 @@ a,button{scroll-margin-top:96px;}
   var latest = { count: 0, target: CONFIG.pageSize, token: null, done: false, loading: false };
   var skeletonMarkup = '<div class="video-thumb"><span class="sk-thumb"></span></div>' +
     '<div class="video-body"><span class="sk-line sk-line--wide"></span><span class="sk-line sk-line--short"></span></div>';
-  var mascotMarkup = '<svg aria-hidden="true"><use href="#mascot"></use></svg>';
   var playMarkup = '<svg class="ico" aria-hidden="true"><use href="#i-play"></use></svg>';
 
   function addSkeletons(grid, count) {
@@ -1290,8 +1253,7 @@ a,button{scroll-margin-top:96px;}
     if (!grid) return;
     var box = document.createElement("div");
     box.className = "empty" + (copy.compact ? " empty--compact" : "");
-    box.innerHTML = '<div class="empty-art">' + mascotMarkup + '</div>' +
-      '<div class="empty-copy"><h3></h3><p></p>' +
+    box.innerHTML = '<div class="empty-copy"><h3></h3><p></p>' +
       '<a class="btn btn-primary" target="_blank" rel="noopener"></a></div>';
     $("h3", box).textContent = copy.title;
     $("p", box).textContent = copy.text;
@@ -1314,15 +1276,15 @@ a,button{scroll-margin-top:96px;}
     var diff = Date.now() - new Date(dateString).getTime();
     if (!isFinite(diff) || diff < 0) return "";
     var days = Math.floor(diff / 86400000);
-    if (days < 1) return "today";
-    if (days < 7) return days + (days === 1 ? " day ago" : " days ago");
+    if (days < 1) return "วันนี้";
+    if (days < 7) return days + " วันที่แล้ว";
     if (days < 30) {
       var weeks = Math.floor(days / 7);
-      return weeks + (weeks === 1 ? " week ago" : " weeks ago");
+      return weeks + " สัปดาห์ที่แล้ว";
     }
     if (days < 365) {
       var months = Math.floor(days / 30);
-      return months + (months === 1 ? " month ago" : " months ago");
+      return months + " เดือนที่แล้ว";
     }
     return String(new Date(dateString).getFullYear());
   }
@@ -1381,7 +1343,7 @@ a,button{scroll-margin-top:96px;}
 
     var meta = document.createElement("p");
     meta.className = "video-meta";
-    meta.textContent = formatViews(video.views) + " views" + (video.when ? " \u00b7 " + video.when : "");
+    meta.textContent = "ยอดดู " + formatViews(video.views) + (video.when ? " \u00b7 " + video.when : "");
 
     body.appendChild(title);
     body.appendChild(meta);
@@ -1443,7 +1405,7 @@ a,button{scroll-margin-top:96px;}
     var stat = stats[id] || {};
     return {
       id: id,
-      title: snippet.title || "Untitled video",
+      title: snippet.title || "วิดีโอไม่มีชื่อ",
       views: stat.views || 0,
       duration: stat.duration || "",
       when: timeAgo(snippet.publishedAt)
@@ -1452,20 +1414,20 @@ a,button{scroll-margin-top:96px;}
 
   function latestFallback() {
     showFallback(videoGrid, {
-      title: "The latest videos are on YouTube.",
-      text: "See uploads and clips on the channel, newest first. Open YouTube to watch.",
+      title: "วิดีโอล่าสุดอยู่บน YouTube",
+      text: "ดูอัปโหลดและคลิปบนช่อง เรียงใหม่สุดก่อน เปิด YouTube เพื่อรับชม",
       href: CONFIG.youtubeUrl,
-      label: "Open the YouTube channel"
+      label: "เปิดช่อง YouTube"
     });
   }
 
   function archiveFallback() {
     showFallback(archiveGrid, {
       compact: true,
-      title: "Past streams live in the Twitch archive.",
-      text: "Past broadcasts are in the Twitch videos tab, newest first. Open it to see what is available.",
+      title: "สตรีมย้อนหลังอยู่ในคลัง Twitch",
+      text: "รายการย้อนหลังอยู่ในแท็บวิดีโอของ Twitch เรียงใหม่สุดก่อน เปิดดูได้ว่ามีอะไรบ้าง",
       href: CONFIG.videosUrl,
-      label: "Browse past streams"
+      label: "ดูสตรีมย้อนหลัง"
     });
   }
 
@@ -1482,7 +1444,7 @@ a,button{scroll-margin-top:96px;}
     videoGrid.setAttribute("aria-busy", "true");
     if (loadMoreBtn) {
       loadMoreBtn.disabled = true;
-      loadMoreBtn.textContent = "Loading videos\u2026";
+      loadMoreBtn.textContent = "กำลังโหลดวิดีโอ\u2026";
     }
 
     var guard = 0;
@@ -1527,7 +1489,7 @@ a,button{scroll-margin-top:96px;}
       videoGrid.setAttribute("aria-busy", "false");
       if (loadMoreBtn) {
         loadMoreBtn.disabled = false;
-        loadMoreBtn.textContent = "Load more videos";
+        loadMoreBtn.textContent = "โหลดวิดีโอเพิ่ม";
       }
     });
   }
