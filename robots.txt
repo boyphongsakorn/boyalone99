@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baln99.gg/sitemap.xml
